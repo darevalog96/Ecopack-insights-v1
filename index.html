@@ -1,0 +1,163 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.brief{font-family:var(--font-sans);padding:.5rem 0 2rem}
+.brief-header{display:flex;align-items:center;gap:12px;margin-bottom:1.5rem;padding-bottom:1rem;border-bottom:0.5px solid var(--color-border-tertiary)}
+.brief-logo{width:40px;height:40px;border-radius:8px;background:#F47B3B;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.brief-logo svg{width:22px;height:22px}
+.brief-ttl{font-size:16px;font-weight:500;color:var(--color-text-primary)}
+.brief-sub{font-size:12px;color:var(--color-text-secondary);margin-top:2px}
+.section{margin-bottom:1.5rem}
+.sec-label{font-size:10px;font-weight:500;color:var(--color-text-secondary);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.insight{background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:14px 16px;margin-bottom:8px;display:flex;gap:14px;align-items:flex-start}
+.insight-icon{flex-shrink:0;width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px}
+.icon-red{background:#FCEBEB}
+.icon-amber{background:#FAEEDA}
+.icon-green{background:#EAF3DE}
+.icon-blue{background:#E6F1FB}
+.insight-body{}
+.insight-title{font-size:13px;font-weight:500;color:var(--color-text-primary);margin-bottom:4px}
+.insight-desc{font-size:12px;color:var(--color-text-secondary);line-height:1.55}
+.insight-action{margin-top:8px;font-size:11px;font-weight:500;color:#F47B3B;background:#FAEEDA;border-radius:6px;padding:5px 10px;display:inline-block;border:0.5px solid #EF9F27}
+.insight-action.green{color:#3B6D11;background:#EAF3DE;border-color:#639922}
+.insight-action.blue{color:#185FA5;background:#E6F1FB;border-color:#378ADD}
+.metric-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin-bottom:1.5rem}
+.mcard{background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:12px 14px}
+.mcard-lbl{font-size:11px;color:var(--color-text-secondary);margin-bottom:4px}
+.mcard-val{font-size:20px;font-weight:500;color:var(--color-text-primary)}
+.mcard-sub{font-size:11px;color:var(--color-text-secondary);margin-top:3px}
+.mcard-val.red{color:#A32D2D}
+.mcard-val.amber{color:#854F0B}
+.mcard-val.green{color:#3B6D11}
+.divider{height:0.5px;background:var(--color-border-tertiary);margin:1.5rem 0}
+</style>
+
+<div class="brief">
+<h2 class="sr-only">Resumen ejecutivo Ecopack — Highlights y acciones para el CEO</h2>
+
+<div class="brief-header">
+  <div class="brief-logo">
+    <svg viewBox="0 0 22 22" fill="none"><rect x="3" y="5" width="16" height="14" rx="2" fill="white" opacity=".3"/><path d="M8 5V4C8 2.9 8.9 2 10 2h2c1.1 0 2 .9 2 2v1" stroke="white" stroke-width="1.6" stroke-linecap="round"/><circle cx="11" cy="13" r="4" fill="white" opacity=".9"/><path d="M9 13.5c.8-1.5 3-1.8 3.8 0" stroke="#F47B3B" stroke-width="1.2" stroke-linecap="round"/><path d="M7 11l1.5-2.2" stroke="#6B7F3A" stroke-width="1.1" stroke-linecap="round"/></svg>
+  </div>
+  <div>
+    <div class="brief-ttl">Resumen ejecutivo — Ecopack</div>
+    <div class="brief-sub">Noviembre 2025 – Abril 2026 · 143 facturas · Datos SAT</div>
+  </div>
+</div>
+
+<div class="metric-row">
+  <div class="mcard"><div class="mcard-lbl">Ventas totales (6 meses)</div><div class="mcard-val">Q641,919</div><div class="mcard-sub">sin IVA: ~Q573,142</div></div>
+  <div class="mcard"><div class="mcard-lbl">Mejor mes</div><div class="mcard-val green">Feb 2026</div><div class="mcard-sub">Q152,813 · 25 facturas</div></div>
+  <div class="mcard"><div class="mcard-lbl">Ticket promedio</div><div class="mcard-val">Q4,489</div><div class="mcard-sub">por factura</div></div>
+  <div class="mcard"><div class="mcard-lbl">Clientes activos</div><div class="mcard-val">30</div><div class="mcard-sub">en el período</div></div>
+</div>
+
+<div class="section">
+  <div class="sec-label">🔴 Alertas críticas — atención inmediata</div>
+
+  <div class="insight">
+    <div class="insight-icon icon-red">🎯</div>
+    <div class="insight-body">
+      <div class="insight-title">Dependencia extrema de 1 cliente — riesgo alto</div>
+      <div class="insight-desc"><strong>Empaques Integrales</strong> representa el <strong>47.9% de todas las ventas</strong> (Q307,407 de Q641,919). Si este cliente pausa pedidos, reduce volumen o cambia de proveedor, Ecopack pierde casi la mitad de sus ingresos de golpe. El top 3 de clientes concentra el <strong>69.3% del total</strong>.</div>
+      <span class="insight-action">→ Acción: fijar una meta de no superar 30% por cliente en 12 meses. Iniciar prospección activa de 5 clientes nuevos por mes.</span>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-icon icon-red">📉</div>
+    <div class="insight-body">
+      <div class="insight-title">Caída sostenida desde febrero — 3 meses a la baja</div>
+      <div class="insight-desc">Ventas de <strong>Q152,813 en Feb → Q126,679 en Mar → Q121,459 en Abr</strong> (abril incompleto al 24). La tendencia es de baja continua tras el pico de febrero. Es el tercer mes consecutivo sin recuperación.</div>
+      <span class="insight-action">→ Acción: revisar si el pico de febrero fue por pedido estacional o nuevo cliente, y si ese volumen puede reactivarse. Llamar a los 5 clientes más grandes esta semana.</span>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-icon icon-amber">⚠️</div>
+    <div class="insight-body">
+      <div class="insight-title">61% de facturas son "crédito sin especificar" — caja en riesgo</div>
+      <div class="insight-desc">El método de pago más común es <em>Crédito / Sin especificar</em> (87 de 143 facturas). Sin seguimiento de cobro activo y fechas de vencimiento, el flujo de caja puede comprometerse seriamente, especialmente con el cliente principal (55 facturas a crédito).</div>
+      <span class="insight-action">→ Acción: mapear cuánto está en cartera vencida vs. vigente. Implementar registro de fecha de pago prometida por factura.</span>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="sec-label">🟡 Oportunidades claras</div>
+
+  <div class="insight">
+    <div class="insight-icon icon-amber">📅</div>
+    <div class="insight-body">
+      <div class="insight-title">Lunes y martes concentran el 47% de las ventas semanales</div>
+      <div class="insight-desc">Los días con mayor volumen son <strong>lunes (Q165,515) y martes (Q140,513)</strong>. Jueves y viernes son fuertes también. El sábado prácticamente no existe (Q42 en todo el período). Hay una oportunidad de optimizar la logística y atención concentrando esfuerzo en los días pico.</div>
+      <span class="insight-action">→ Acción: asegurarse de que stock, empaque y personal estén disponibles al 100% los lunes y martes. Explorar si se puede activar jueves-viernes con descuentos por volumen.</span>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-icon icon-amber">💰</div>
+    <div class="insight-body">
+      <div class="insight-title">Clientes institucionales = tickets gigantes pero irregulares</div>
+      <div class="insight-desc">Tres clientes del sector público (IGSS Zona 5, IGSS Zona 11, Dirección de Salud Santa Rosa) generaron entre Q24,000 y Q37,000 en una sola factura, pero solo compraron una vez cada uno. Son oportunidades de alto valor desaprovechadas.</div>
+      <span class="insight-action">→ Acción: contactar proactivamente a estas instituciones antes de que abran su próxima licitación o proceso de compra. Formalizar una relación con cada una.</span>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-icon icon-green">🔁</div>
+    <div class="insight-body">
+      <div class="insight-title">Empanadas Argentinas — cliente modelo de frecuencia</div>
+      <div class="insight-desc"><strong>21 facturas en 6 meses</strong>, con una frecuencia promedio de <strong>cada 8.3 días</strong>. Es el cliente con mayor recurrencia del portafolio, aunque su ticket promedio es bajo (Q879). Hay potencial de hacer crecer ese ticket con paquetes o descuentos por volumen.</div>
+      <span class="insight-action green">→ Acción: ofrecer precio especial por pedido mínimo de Q1,500. Podría duplicar el ingreso de este cliente sin esfuerzo de adquisición.</span>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="sec-label">🟢 Lo que está funcionando bien</div>
+
+  <div class="insight">
+    <div class="insight-icon icon-green">📈</div>
+    <div class="insight-body">
+      <div class="insight-title">Q641,919 en 6 meses — base sólida para escalar</div>
+      <div class="insight-desc">Con solo 30 clientes activos y sin datos de marketing, Ecopack está generando en promedio <strong>Q107,000 mensuales</strong>. El negocio tiene una base real y funcional desde la que se puede crecer de forma ordenada si se soluciona la concentración de cliente.</div>
+      <span class="insight-action green">→ Acción: establecer meta de Q130,000/mes para Q3 2026, con diversificación de al menos 5 clientes nuevos de más de Q5,000/mes.</span>
+    </div>
+  </div>
+
+  <div class="insight">
+    <div class="insight-icon icon-green">🤝</div>
+    <div class="insight-body">
+      <div class="insight-title">Comercios S.A. — cliente de alto valor y recurrencia creciente</div>
+      <div class="insight-desc"><strong>13 facturas, Q95,647 totales, ticket promedio Q7,357</strong> con una frecuencia de cada 10.4 días. Es el cliente con el mejor equilibrio entre volumen, recurrencia y ticket alto. Un cliente estratégico que debería tener un trato preferencial formal.</div>
+      <span class="insight-action green">→ Acción: formalizar un contrato marco anual con Comercios S.A. para asegurar volumen garantizado y mejorar condiciones de pago.</span>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<div class="section">
+  <div class="sec-label">📋 Datos que faltan para tomar mejores decisiones</div>
+  <div class="insight">
+    <div class="insight-icon icon-blue">🔍</div>
+    <div class="insight-body">
+      <div class="insight-title">Sin estos datos, la mitad del dashboard no puede calcularse</div>
+      <div class="insight-desc">
+        Para completar el análisis y habilitar los KPIs de margen bruto, stock sugerido y ventas por producto, se necesita:<br><br>
+        <strong>1.</strong> Detalle de líneas por factura — qué medida de bolsa, cuántas unidades, precio unitario.<br>
+        <strong>2.</strong> Lista de productos con costo de producción/compra.<br>
+        <strong>3.</strong> Stock actual por SKU.<br>
+        <strong>4.</strong> Fechas de cobro real de las facturas a crédito.
+      </div>
+      <span class="insight-action blue">→ Próximo paso: compartir esos datos y el dashboard se convierte en una herramienta completa de gestión.</span>
+    </div>
+  </div>
+</div>
+
+</div>
